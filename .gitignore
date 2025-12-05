@@ -1,5 +1,6 @@
 # Mine
 .idea/
+.vscode/
 data/
 logs/
 models/
